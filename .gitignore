@@ -1,0 +1,48 @@
+
+# Terraform provider plugins and cache
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files containing sensitive data
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# AWS credentials
+.aws/
+credentials
+aws_credentials
+
+# Environment variables
+.env
+.env.*
+
+# Private keys and certificates
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+
+# VS Code settings
+.vscode/
